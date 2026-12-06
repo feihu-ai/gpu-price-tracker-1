@@ -1909,5 +1909,12 @@
     "price": 13361.26,
     "currency": "CNY",
     "source": "open.er-api.com"
+  },
+  {
+    "date": "2026-12-06",
+    "product": "RTX 5090",
+    "price": 13371.85,
+    "currency": "CNY",
+    "source": "open.er-api.com"
   }
 ]
